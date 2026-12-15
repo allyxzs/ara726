@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testar:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Versões
+        run: |
+          rustc --version
+          cargo --version
+      - name: Testes
+        run: cargo test
+      - name: Compilar release e conferir o gráfico byte a byte
+        run: |
+          cargo build --release
+          chmod +x bin/ara726
+          ./bin/ara726 demo
+          ./bin/ara726 flags --arquivo exemplo/flags.json
+          ./bin/ara726 avaliar --flag novo-checkout --usuario ana --segmento beta --atributo plano=pro
+          ./bin/ara726 simular --populacao 1000
+          ./bin/ara726 grafico /tmp/grafico-726.svg
+          diff assets/grafico.svg /tmp/grafico-726.svg
