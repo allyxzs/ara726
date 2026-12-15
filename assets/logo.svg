@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <rect x="14" y="14" width="164" height="164" rx="18" fill="#33383f" stroke="#101214" stroke-width="5"/>
+  <rect x="24" y="24" width="144" height="144" rx="12" fill="none" stroke="#4b535c" stroke-width="2"/>
+  <circle cx="34" cy="34" r="6" fill="#22262a" stroke="#8b949e" stroke-width="2"/>
+  <circle cx="158" cy="34" r="6" fill="#22262a" stroke="#8b949e" stroke-width="2"/>
+  <circle cx="34" cy="158" r="6" fill="#22262a" stroke="#8b949e" stroke-width="2"/>
+  <circle cx="158" cy="158" r="6" fill="#22262a" stroke="#8b949e" stroke-width="2"/>
+  <!-- disjuntor verde ligado -->
+  <rect x="42" y="52" width="34" height="88" rx="8" fill="#191c1f" stroke="#101214" stroke-width="3"/>
+  <rect x="55" y="62" width="8" height="68" rx="4" fill="#060708"/>
+  <rect x="47" y="58" width="24" height="30" rx="6" fill="#4b535c" stroke="#14171a" stroke-width="2"/>
+  <rect x="52" y="70" width="14" height="5" rx="2" fill="#3fb950"/>
+  <!-- disjuntor amarelo no meio do rollout -->
+  <rect x="84" y="52" width="34" height="88" rx="8" fill="#191c1f" stroke="#101214" stroke-width="3"/>
+  <rect x="97" y="62" width="8" height="68" rx="4" fill="#060708"/>
+  <rect x="89" y="58" width="24" height="30" rx="6" fill="#4b535c" stroke="#14171a" stroke-width="2"/>
+  <rect x="94" y="70" width="14" height="5" rx="2" fill="#f2c14e"/>
+  <!-- alavanca vermelha de emergência -->
+  <rect x="126" y="44" width="36" height="104" rx="9" fill="#2b0f0d" stroke="#5c1712" stroke-width="3"/>
+  <rect x="139" y="54" width="10" height="84" rx="5" fill="#060708"/>
+  <rect x="130" y="50" width="28" height="38" rx="8" fill="#c93a32" stroke="#5c1712" stroke-width="2"/>
+  <rect x="136" y="65" width="16" height="6" rx="3" fill="#ffb4ae"/>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#2b2f33"/>
+<rect x="18" y="18" width="784" height="424" rx="14" fill="#3a4046" stroke="#171a1d" stroke-width="3"/>
+<circle cx="42" cy="42" r="9" fill="#22262a" stroke="#8b949e" stroke-width="2"/><line x1="36" y1="42" x2="48" y2="42" stroke="#8b949e" stroke-width="2"/>
+<circle cx="778" cy="42" r="9" fill="#22262a" stroke="#8b949e" stroke-width="2"/><line x1="772" y1="42" x2="784" y2="42" stroke="#8b949e" stroke-width="2"/>
+<circle cx="42" cy="418" r="9" fill="#22262a" stroke="#8b949e" stroke-width="2"/><line x1="36" y1="418" x2="48" y2="418" stroke="#8b949e" stroke-width="2"/>
+<circle cx="778" cy="418" r="9" fill="#22262a" stroke="#8b949e" stroke-width="2"/><line x1="772" y1="418" x2="784" y2="418" stroke="#8b949e" stroke-width="2"/>
+<text x="60" y="66" font-family="monospace" font-size="21" font-weight="bold" fill="#f2c14e">ARA 726 · FEATURE FLAGS</text>
+<text x="60" y="90" font-family="monospace" font-size="13" fill="#c9d1d9">simulação local de 1000 usuários sintéticos por flag — barra: % dentro · traço amarelo: rollout configurado</text>
+<line x1="210.0" y1="112" x2="210.0" y2="392" stroke="#4b535c" stroke-width="1"/><text x="210.0" y="410" font-family="monospace" font-size="11" fill="#8b949e" text-anchor="middle">0%</text>
+<line x1="327.5" y1="112" x2="327.5" y2="392" stroke="#4b535c" stroke-width="1"/><text x="327.5" y="410" font-family="monospace" font-size="11" fill="#8b949e" text-anchor="middle">25%</text>
+<line x1="445.0" y1="112" x2="445.0" y2="392" stroke="#4b535c" stroke-width="1"/><text x="445.0" y="410" font-family="monospace" font-size="11" fill="#8b949e" text-anchor="middle">50%</text>
+<line x1="562.5" y1="112" x2="562.5" y2="392" stroke="#4b535c" stroke-width="1"/><text x="562.5" y="410" font-family="monospace" font-size="11" fill="#8b949e" text-anchor="middle">75%</text>
+<line x1="680.0" y1="112" x2="680.0" y2="392" stroke="#4b535c" stroke-width="1"/><text x="680.0" y="410" font-family="monospace" font-size="11" fill="#8b949e" text-anchor="middle">100%</text>
+<text x="196" y="139" font-family="monospace" font-size="13" fill="#e6edf3" text-anchor="end">novo-checkout</text>
+<rect x="210.0" y="122" width="470.0" height="24" rx="4" fill="#22262a"/>
+<rect x="210.0" y="122" width="116.1" height="24" rx="4" fill="#3fb950"/>
+<line x1="327.5" y1="118" x2="327.5" y2="150" stroke="#f2c14e" stroke-width="3"/>
+<text x="688" y="139" font-family="monospace" font-size="11" fill="#e6edf3">24,7% (247/1000)</text>
+<text x="196" y="185" font-family="monospace" font-size="13" fill="#e6edf3" text-anchor="end">busca-ia</text>
+<rect x="210.0" y="168" width="470.0" height="24" rx="4" fill="#22262a"/>
+<rect x="210.0" y="168" width="242.1" height="24" rx="4" fill="#3fb950"/>
+<line x1="445.0" y1="164" x2="445.0" y2="196" stroke="#f2c14e" stroke-width="3"/>
+<text x="688" y="185" font-family="monospace" font-size="11" fill="#e6edf3">51,5% (515/1000)</text>
+<text x="196" y="231" font-family="monospace" font-size="13" fill="#e6edf3" text-anchor="end">modo-escuro</text>
+<rect x="210.0" y="214" width="470.0" height="24" rx="4" fill="#22262a"/>
+<rect x="210.0" y="214" width="470.0" height="24" rx="4" fill="#3fb950"/>
+<line x1="680.0" y1="210" x2="680.0" y2="242" stroke="#f2c14e" stroke-width="3"/>
+<text x="688" y="231" font-family="monospace" font-size="11" fill="#e6edf3">100,0% (1000/1000)</text>
+<text x="196" y="277" font-family="monospace" font-size="13" fill="#e6edf3" text-anchor="end">pagamento-pix</text>
+<rect x="210.0" y="260" width="470.0" height="24" rx="4" fill="#22262a"/>
+<rect x="210.0" y="260" width="48.9" height="24" rx="4" fill="#3fb950"/>
+<line x1="257.0" y1="256" x2="257.0" y2="288" stroke="#f2c14e" stroke-width="3"/>
+<text x="688" y="277" font-family="monospace" font-size="11" fill="#e6edf3">10,4% (104/1000)</text>
+<text x="196" y="323" font-family="monospace" font-size="13" fill="#e6edf3" text-anchor="end">relatorio-legado</text>
+<rect x="210.0" y="306" width="470.0" height="24" rx="4" fill="#22262a"/>
+<line x1="680.0" y1="302" x2="680.0" y2="334" stroke="#f2c14e" stroke-width="3"/>
+<text x="688" y="323" font-family="monospace" font-size="11" fill="#e6edf3">0,0% (0/1000)</text>
+<text x="196" y="369" font-family="monospace" font-size="13" fill="#e6edf3" text-anchor="end">experimento-preco</text>
+<rect x="210.0" y="352" width="470.0" height="24" rx="4" fill="#22262a"/>
+<line x1="586.0" y1="348" x2="586.0" y2="380" stroke="#f2c14e" stroke-width="3"/>
+<text x="688" y="369" font-family="monospace" font-size="11" fill="#e6edf3">0,0% (0/1000)</text>
+</svg>
