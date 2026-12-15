@@ -1,0 +1,18 @@
+[package]
+name = "ara726"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 726 Feature Flags — lançamentos graduais locais com rollout determinístico e botão de pânico, sem rede e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara726"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara726"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
